@@ -46,3 +46,7 @@ mvn test
 - [`instructions.md`](instructions.md) : mode d'emploi et liste des options
 - [`rapport/guide_comprehension.md`](rapport/guide_comprehension.md) : fonctionnement du projet
 - [`rapport/guide_interface.md`](rapport/guide_interface.md) : construction de l'interface graphique
+
+## Licence
+
+Projet sous [licence MIT](LICENSE).

@@ -1,0 +1,19 @@
+# Fichiers compilés
+target/
+*.class
+
+# Données locales : sauvegarde des comptes et catalogue complet
+spatify.sav
+data/spotify_millsongdata.csv
+
+# Éditeurs
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Système
+.DS_Store
+Thumbs.db
